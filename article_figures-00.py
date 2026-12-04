@@ -1,7 +1,7 @@
 """Article-level summary figures built only from the CSV tables in outputs-00.
 
 Usage:  python article_figures-00.py <outputs-00/tables> <output figure folder>
-Produces (PNG 300 dpi + PDF):
+Produces (PNG 600 dpi + PDF):
   fig_workflow        research workflow (9-8-7 protocol and analysis stages)
   fig_mase_heatmap    series x method MASE matrix (scale-free accuracy)
   fig_selection       adaptive selection frequency, honest vs optimistic inner score
