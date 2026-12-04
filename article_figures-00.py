@@ -33,7 +33,7 @@ plt.rcParams.update({"font.size": 10, "font.family": "DejaVu Sans"})
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.png", dpi=300, bbox_inches="tight")
+    fig.savefig(OUT / f"{name}.png", dpi=600, bbox_inches="tight")
     fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight")
     plt.close(fig)
 
