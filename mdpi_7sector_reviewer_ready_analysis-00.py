@@ -2534,7 +2534,7 @@ def save_tables_and_figures(output_dir: Path, tables: dict[str, pd.DataFrame]):
     for number in plt.get_fignums():
         figure = plt.figure(number)
         safe = f"figure_{number:02d}"
-        _safe_save(lambda path, fig=figure: fig.savefig(path, dpi=300, bbox_inches="tight", format="png"),
+        _safe_save(lambda path, fig=figure: fig.savefig(path, dpi=600, bbox_inches="tight", format="png"),
                    figure_dir / f"{safe}.png")
         _safe_save(lambda path, fig=figure: fig.savefig(path, bbox_inches="tight", format="pdf"),
                    figure_dir / f"{safe}.pdf")
