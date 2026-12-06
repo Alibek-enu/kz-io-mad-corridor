@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Sequential median–MAD diagnostic corridor and leakage-free forecast evaluation for Kazakhstan's seven-sector input–output flows: code and data"
+title: "Leakage-free forecast evaluation and sequential median–MAD monitoring of short sectoral input–output flows: evidence from Kazakhstan: code and data"
 type: software
 license: MIT
 authors:
