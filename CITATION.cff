@@ -7,12 +7,43 @@ authors:
   - family-names: Kerimkhulle
     given-names: Seyit
     affiliation: "L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0000-0002-5886-6064"
   - family-names: Adalbek
     given-names: Alibek
     affiliation: "S. Seifullin Kazakh Agro Technical Research University, Astana, Kazakhstan"
-  - family-names: Alimova
-    given-names: Janar
-    affiliation: "Toraighyrov University, Pavlodar, Kazakhstan"
+    orcid: "https://orcid.org/0000-0001-8543-2192"
+  - family-names: Muratov
+    given-names: Ablakim
+    affiliation: "M. Auezov South Kazakhstan Research University, Shymkent, Kazakhstan"
+    orcid: "https://orcid.org/0000-0001-7912-7212"
+  - family-names: Kuttykozhayeva
+    given-names: Shakharzat
+    affiliation: "Sh. Ualikhanov Kokshetau University, Kokshetau, Kazakhstan"
+    orcid: "https://orcid.org/0000-0001-9972-8322"
+  - family-names: Dildebayeva
+    given-names: Zhulduz
+    affiliation: "International Engineering and Technological University, Almaty, Kazakhstan"
+    orcid: "https://orcid.org/0000-0003-4901-0288"
+  - family-names: Uchkampirova
+    given-names: Aigul
+    affiliation: "L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0000-0002-7887-1696"
+  - family-names: Shodorova
+    given-names: Nailya
+    affiliation: "Sustainable Innovation and Technology Foundation, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0009-0006-8606-9181"
+  - family-names: Tleubayev
+    given-names: Azat
+    affiliation: "S. Seifullin Kazakh Agro Technical Research University, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0000-0002-1361-0671"
+  - family-names: Khamitova
+    given-names: Zhainagul
+    affiliation: "L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0009-0005-3351-7449"
+  - family-names: Maxutova
+    given-names: Natalya
+    affiliation: "L.N. Gumilyov Eurasian National University, Astana, Kazakhstan"
+    orcid: "https://orcid.org/0009-0009-3079-6779"
 repository-code: "https://github.com/Alibek-enu/kz-io-mad-corridor"
 keywords:
   - short time series
