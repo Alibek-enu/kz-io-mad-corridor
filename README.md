@@ -1,14 +1,13 @@
-# Sequential Median–MAD Diagnostic Corridor and Leakage-Free Forecast Evaluation for Kazakhstan's Seven-Sector Input–Output Flows
+# Leakage-Free Forecast Evaluation and Sequential Median–MAD Monitoring of Short Sectoral Input–Output Flows: Evidence from Kazakhstan
 
-Code, data and results accompanying the manuscript *“A Sequential Median–MAD Diagnostic Corridor for Short Sectoral
-Input–Output Flows with Leakage-Free Forecast Evaluation: Evidence from Kazakhstan”* (manuscript prepared for submission to *Mathematics*, MDPI).
+Code and data accompanying the manuscript submitted to *Forecasting* (MDPI), Special Issue "Benchmark Models in Time Series Forecasting".
 
 The repository reproduces every table and figure of the paper from the original OECD input–output matrices.
 
 ## What the code does
 
 * Builds two annual series per sector from the OECD Input–Output Tables (IOTs), 2021 edition, for Kazakhstan, 1995–2018:
-  **Buy** — intermediate demand for the sector's output (row sums), and **Sell** — intermediate supply received by the
+  **Buy** – intermediate demand for the sector's output (row sums), and **Sell** – intermediate supply received by the
   sector (column sums), for seven sectors (AGR, MNG, MNF, SRV, CST, TRD, TRN): 14 series × 24 years.
 * Evaluates one-step-ahead forecasts under the **9–8–7 temporal evaluation protocol**
   (training 1995–2003, residual calibration 2004–2011, diagnostics 2012–2018) with expanding-window
