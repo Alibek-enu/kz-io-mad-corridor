@@ -29,7 +29,14 @@ SECTORS = ["AGR", "MNG", "MNF", "SRV", "CST", "TRD", "TRN"]
 SERIES = [f"{s}_{i}" for s in SECTORS for i in ("Buy", "Sell")]
 METHODS = ["Naive", "Drift", "Linear", "Polynomial-2", "Exponential", "Logarithmic", "Power",
            "ETS", "Gaussian LWLR", "Exponential LWLR", "Adaptive rolling selector"]
-plt.rcParams.update({"font.size": 10, "font.family": "DejaVu Sans"})
+plt.rcParams.update({
+    "font.size": 10,
+    "font.family": ["Palatino Linotype", "DejaVu Sans"],
+    "mathtext.fontset": "custom",
+    "mathtext.rm": "Palatino Linotype",
+    "mathtext.it": "Palatino Linotype:italic",
+    "mathtext.bf": "Palatino Linotype:bold",
+})
 
 
 def save(fig, name):

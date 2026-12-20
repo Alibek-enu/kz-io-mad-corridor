@@ -196,6 +196,11 @@ ERROR_REGIME_COLORS = {
 plt.rcParams.update({
     "figure.max_open_warning": 100,
     "font.size": 10,
+    "font.family": ["Palatino Linotype", "DejaVu Sans"],
+    "mathtext.fontset": "custom",
+    "mathtext.rm": "Palatino Linotype",
+    "mathtext.it": "Palatino Linotype:italic",
+    "mathtext.bf": "Palatino Linotype:bold",
     "axes.titlesize": 12,
     "axes.labelsize": 10,
 })
