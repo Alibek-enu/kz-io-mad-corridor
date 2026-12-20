@@ -95,6 +95,9 @@ python mdpi_7sector_reviewer_ready_analysis-00.py --save-results --no-show --out
 python revision_r1_analyses-00.py --output-dir outputs-00_revision-R1/analyses
 # Extended Monte Carlo: five data-generating processes x T = 24, 40, 60 (about one hour on two cores)
 python mc_dgp_extension-00.py --reps 300 --workers 2 --output-dir outputs-00_revision-R1/simulation
+# Sensitivity of the extended Monte Carlo to persistence and noise: phi in {0.3, 0.6, 0.9} x sigma in {0.10, 0.30}
+# x T in {24, 40}; 28 settings, 200 replications each (about 47 minutes on two cores)
+python mc_dgp_sensitivity-00.py --reps 200 --workers 2 --output-dir outputs-00_revision-R1/simulation_sensitivity
 ```
 
 `tables_9-8-7` and `tables_5-5-14` hold the rerun tables. Apart from the corrected selector ablation

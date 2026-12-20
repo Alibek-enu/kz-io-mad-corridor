@@ -1,0 +1,37 @@
+                 Parameter                                     Value
+  Replications per setting                                       200
+                  Settings                                        28
+                  phi grid                             0.3, 0.6, 0.9
+                sigma grid                                  0.1, 0.3
+                 Lengths T                                    24, 40
+Drift mu (log), calibrated                                  0.070754
+                     Seeds 9000 + 100000*setting_index + replication
+      DGP  phi  sigma  T              Method  Mean_rel_RMSE  Share_beats_Naive  Mean_MASE  Mean_rank_RMSE  Mean_rank_MASE
+ar1_level  0.3    0.1 24         Logarithmic       0.913318              0.775   0.937654          3.8750          3.8250
+ar1_level  0.3    0.1 40 Combination: all 10       0.880042              0.975   0.915135          3.1200          3.4950
+ar1_level  0.3    0.3 24               Power       0.905998              0.745   0.946323          3.8400          3.7250
+ar1_level  0.3    0.3 40               Power       0.887153              0.855   0.935540          3.4825          3.1525
+ar1_level  0.6    0.1 24 Combination: all 10       1.001738              0.495   1.018790          3.5900          3.6850
+ar1_level  0.6    0.1 40 Combination: all 10       0.989186              0.565   1.011094          2.5800          2.6250
+ar1_level  0.6    0.3 24 Combination: all 10       0.988117              0.560   1.110652          3.4400          3.8650
+ar1_level  0.6    0.3 40 Combination: all 10       0.972703              0.655   1.025807          2.1250          2.5350
+ar1_level  0.9    0.1 24               Naive       1.000000              0.000   1.027648          2.1900          2.4600
+ar1_level  0.9    0.1 40               Naive       1.000000              0.000   1.051083          1.5100          1.7950
+ar1_level  0.9    0.3 24               Naive       1.000000              0.000   1.087510          2.6625          2.5625
+ar1_level  0.9    0.3 40               Naive       1.000000              0.000   1.079983          1.8825          1.9325
+       rw  NaN    0.1 24               Drift       0.874748              0.955   1.567706          2.5975          2.6975
+       rw  NaN    0.1 40               Drift       0.901208              1.000   1.932454          2.5600          2.1500
+       rw  NaN    0.3 24               Naive       1.000000              0.000   1.842663          2.8350          2.9850
+       rw  NaN    0.3 40               Drift       1.006881              0.400   2.367550          2.9050          2.6300
+   ts_ar1  0.3    0.1 24         Exponential       0.839235              0.870   1.479856          2.7800          3.1850
+   ts_ar1  0.3    0.1 40         Exponential       0.812160              0.910   1.767726          2.4500          2.0750
+   ts_ar1  0.3    0.3 24              Linear       0.938315              0.725   1.618097          3.6700          3.6950
+   ts_ar1  0.3    0.3 40 Combination: all 10       0.939998              0.715   2.031026          4.6200          3.3150
+   ts_ar1  0.6    0.1 24               Drift       0.890167              1.000   1.558698          2.7600          2.8100
+   ts_ar1  0.6    0.1 40               Drift       0.911167              1.000   1.965347          2.9800          2.5800
+   ts_ar1  0.6    0.3 24 Combination: all 10       0.987312              0.545   1.801135          3.5600          3.6050
+   ts_ar1  0.6    0.3 40               Naive       1.000000              0.000   2.205340          3.6250          3.2700
+   ts_ar1  0.9    0.1 24               Drift       0.869526              0.990   1.533903          2.2275          2.4675
+   ts_ar1  0.9    0.1 40               Drift       0.901016              1.000   1.948191          2.3950          2.0300
+   ts_ar1  0.9    0.3 24               Naive       1.000000              0.000   1.913012          2.8475          3.0625
+   ts_ar1  0.9    0.3 40               Naive       1.000000              0.000   2.328841          2.3550          2.5500

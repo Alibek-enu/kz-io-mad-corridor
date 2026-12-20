@@ -1,0 +1,8 @@
+﻿Parameter,Value
+Replications per setting,200
+Settings,28
+phi grid,"0.3, 0.6, 0.9"
+sigma grid,"0.1, 0.3"
+Lengths T,"24, 40"
+"Drift mu (log), calibrated",0.0707542179961072
+Seeds,9000 + 100000*setting_index + replication
