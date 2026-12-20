@@ -1,0 +1,31 @@
+﻿Lambda,Level,Blocks,Below_or_positive,Above_or_negative,Ties,p_two_sided,p_one_sided_below,Currency
+1.0,pooled exceedances,61,46,15,0,8.837556327558756e-05,4.418778163779378e-05,USD
+1.0,diagnostic years,7,5,2,0,0.453125,0.2265625,USD
+1.0,series,11,11,0,3,0.0009765625,0.00048828125,USD
+1.5,pooled exceedances,41,35,6,0,4.873598300036974e-06,2.436799150018487e-06,USD
+1.5,diagnostic years,6,5,1,1,0.21875,0.109375,USD
+1.5,series,13,13,0,1,0.000244140625,0.0001220703125,USD
+2.0,pooled exceedances,33,27,6,0,0.0003240634687244892,0.0001620317343622446,USD
+2.0,diagnostic years,6,5,1,1,0.21875,0.109375,USD
+2.0,series,12,12,0,2,0.00048828125,0.000244140625,USD
+2.5,pooled exceedances,21,20,1,0,2.09808349609375e-05,1.049041748046875e-05,USD
+2.5,diagnostic years,5,5,0,2,0.0625,0.03125,USD
+2.5,series,10,10,0,4,0.001953125,0.0009765625,USD
+3.0,pooled exceedances,8,8,0,0,0.0078125,0.00390625,USD
+3.0,diagnostic years,4,4,0,3,0.125,0.0625,USD
+3.0,series,6,6,0,8,0.03125,0.015625,USD
+1.0,pooled exceedances,62,30,32,0,0.8990763136528589,0.6482316643223633,KZT
+1.0,diagnostic years,7,4,3,0,1.0,0.5,KZT
+1.0,series,8,3,5,6,0.7265625,0.85546875,KZT
+1.5,pooled exceedances,41,19,22,0,0.755228657504631,0.7336453723819432,KZT
+1.5,diagnostic years,6,3,3,1,1.0,0.65625,KZT
+1.5,series,7,3,4,7,1.0,0.7734375,KZT
+2.0,pooled exceedances,29,12,17,0,0.45825831964612007,0.867534551769495,KZT
+2.0,diagnostic years,6,3,3,1,1.0,0.65625,KZT
+2.0,series,8,3,5,6,0.7265625,0.85546875,KZT
+2.5,pooled exceedances,21,11,10,0,1.0,0.5,KZT
+2.5,diagnostic years,7,4,3,0,1.0,0.5,KZT
+2.5,series,7,4,3,7,1.0,0.5,KZT
+3.0,pooled exceedances,14,6,8,0,0.79052734375,0.78802490234375,KZT
+3.0,diagnostic years,6,3,3,1,1.0,0.65625,KZT
+3.0,series,7,3,4,7,1.0,0.7734375,KZT

@@ -1,0 +1,4 @@
+﻿Corridor,N,Coverage_percent,Mean_width,Below,Near,Above
+"Sequential, lambda = 1.5 (primary)",98,58.16326530612245,6.656981185052575,35,57,6
+"Static calibration, lambda = 1.5",98,41.83673469387755,4.602452165404543,47,41,10
+"Static calibration, lambda matched to the sequential mean width of each series",98,60.204081632653065,6.656981185052574,32,59,7

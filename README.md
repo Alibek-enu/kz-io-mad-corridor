@@ -83,6 +83,24 @@ tuning parameters in `outputs-00/tables/run_metadata.csv` and `software_versions
 Expected SHA-256 of the analysis panel:
 `dfd4227b1879c7ebd0d78bfa31d6d192e5eabe5ecc9f8df1b72f1c208d061f4e`
 
+### Revision R1 (December 2026)
+
+Analyses added in response to the first review round are in `outputs-00_revision-R1`:
+
+```bash
+# Rerun of the main analysis with the optimistic (ablation) inner score on the same inner window as the honest score
+python mdpi_7sector_reviewer_ready_analysis-00.py --save-results --no-show --output-dir outputs-00_revision-R1/main_9-8-7
+# Nominal-tenge re-analysis, 2015 decomposition, selection stability, forecast combinations,
+# trailing-window (one-sided Hampel-type) and equal-width corridor comparisons, bandwidth-floor diagnostics
+python revision_r1_analyses-00.py --output-dir outputs-00_revision-R1/analyses
+# Extended Monte Carlo: five data-generating processes x T = 24, 40, 60 (about one hour on two cores)
+python mc_dgp_extension-00.py --reps 300 --workers 2 --output-dir outputs-00_revision-R1/simulation
+```
+
+`tables_9-8-7` and `tables_5-5-14` hold the rerun tables. Apart from the corrected selector ablation
+(`ablation_selector_inner_score.csv`, `adaptive_selection_frequency.csv`, `model_selection_trace.csv`) they agree with
+`outputs-00` to within 2e-4 relative. Exchange rates: World Bank WDI, PA.NUS.FCRF (KZT per USD, period average).
+
 ## Data source
 
 OECD. *Input-Output Tables (IOTs)*, 2021 edition; variable TTL (total: domestic output plus imports);

@@ -689,15 +689,21 @@ def rolling_origin_predictions(years: np.ndarray, y: np.ndarray) -> RollingResul
         rmsse_scales[output_index] = float(np.mean(np.square(differences)))
 
         # Outer one-step forecasts: fitted/tuned on observations before test_index.
+        # The optimistic (ablation) scores are computed on the SAME inner window
+        # as the honest scores (endpoints honest_start..test_index-1), so that the
+        # two selectors differ only in how tuning enters the inner score
+        # (revision R1: matched inner windows).
         for model in UNTUNED_MODELS:
             predictions[model][output_index] = base[model][test_index]
             optimistic_scores[model][output_index] = float(_history_rmse(
-                base[model][None, :], y, INNER_MIN_TRAIN_YEARS, test_index
+                base[model][None, :], y, honest_start, test_index
             )[0])
         for model in TUNED_MODELS:
-            index, optimistic = tuned_choice(base, model, y, test_index)
+            index, _ = tuned_choice(base, model, y, test_index)
             predictions[model][output_index] = base[model][index, test_index]
-            optimistic_scores[model][output_index] = optimistic
+            optimistic_scores[model][output_index] = float(np.min(
+                _history_rmse(base[model], y, honest_start, test_index)
+            ))
             if model == "ETS":
                 ets_variants[output_index] = ETS_VARIANTS[index]
             else:

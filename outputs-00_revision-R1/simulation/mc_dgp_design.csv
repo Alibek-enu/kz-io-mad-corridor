@@ -1,0 +1,11 @@
+﻿Parameter,Value
+Replications per DGP and length,300
+Lengths T,"24, 40, 60"
+Initial training (observations),9
+"Drift mu (log), median of 14 series",0.0707542179961072
+"Volatility sigma (log), median of 14 series",0.19290730367267458
+"AR(1) phi of log deviations from a linear trend, median of 14 series",0.8275138387222827
+Break (rw_break),drift mu -> -mu/2 and level -0.30 at t = round(0.6 T)
+Shocks (rw_shocks),1999: -0.25; 2009: -0.35; 2015: -0.25; 2016: -0.30; 2017: +0.20
+Bandwidth grid,0.50-10.00 (39)
+Seeds,7000 + 100000*dgp_index + 1000*length_index + replication
